@@ -3,7 +3,7 @@ name: Deploy Solar System Clock
 on:
   push:
     branches: ["main"]
-    paths: ["solar-system-clock/**", "concertina-hero/**"]
+    paths: ["solar-system-clock/**"]
   workflow_dispatch:
 
 jobs:
