@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repeating Brick Pattern Demo</title>
+  <style>
+    :root {
+      --page-color: #d6d6d6;
+      --tile-size: 768px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-height: 100%;
+      background: var(--page-color);
+    }
+
+    body {
+      min-height: 2400px;
+      margin: 0;
+      color: #050505;
+      background-color: var(--page-color);
+      background-image: url("repeating-brick-pattern.svg");
+      background-repeat: repeat;
+      background-position: 0 0;
+      background-size: var(--tile-size) var(--tile-size);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    main {
+      display: grid;
+      min-height: 100vh;
+      place-items: center;
+      padding: 48px 24px;
+    }
+
+    .note {
+      max-width: 34rem;
+      padding: 24px 28px;
+      border: 2px solid #050505;
+      background: rgba(214, 214, 214, 0.92);
+      box-shadow: 8px 8px 0 rgba(5, 5, 5, 0.18);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      line-height: 1;
+    }
+
+    p {
+      max-width: 28rem;
+      margin: 0;
+      font-size: 1.05rem;
+      line-height: 1.5;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="note" aria-labelledby="title">
+      <h1 id="title">Seamless SVG tile</h1>
+      <p>This page uses <code>repeating-brick-pattern.svg</code> as a repeated CSS background. The gray showing through the brick faces proves the white areas are transparent.</p>
+    </section>
+  </main>
+</body>
+</html>
