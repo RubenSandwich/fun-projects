@@ -31,7 +31,7 @@
 #v(header-section-gap)
 #section-title[Skills]
 #v(heading-gap)
-Design systems; accessibility; CMS; APIs; ETL; unit testing; CI/CD; iOS and Android.
+Design systems; Accessibility; Technical leadership; Cross-functional collaboration
 
 #v(section-gap)
 #section-title[Experience]
@@ -50,7 +50,7 @@ Design systems; accessibility; CMS; APIs; ETL; unit testing; CI/CD; iOS and Andr
 
 #job(
   [Senior Software Engineer],
-  [Sep 2022 - May 2023 (#link-text("https://news.shopify.com/important-team-and-business-changes")[laid off])],
+  [Sep 2022 - May 2023 (laid off)],
   [Shopify],
   [Pittsburgh, PA],
   [
