@@ -1,0 +1,43 @@
+# uv-managed environments and local caches
+.venv/
+.uv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging and build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type-checker, linter, and test-tool caches
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.pyre/
+.pytype/
+.hypothesis/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs, editor, and operating-system files
+*.log
+.DS_Store
+
+# Generated archives are not part of this project; STL models remain tracked.
+models/*.zip
